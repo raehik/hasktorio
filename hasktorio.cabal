@@ -1,0 +1,48 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.36.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           hasktorio
+version:        0.1.0
+synopsis:       TODO
+description:    Please see README.md.
+category:       Types, Data
+homepage:       https://github.com/raehik/hasktorio#readme
+bug-reports:    https://github.com/raehik/hasktorio/issues
+author:         Ben Orchard
+maintainer:     Ben Orchard <thefirstmuffinman@gmail.com>
+license:        MIT
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+    CHANGELOG.md
+
+source-repository head
+  type: git
+  location: https://github.com/raehik/hasktorio
+
+library
+  exposed-modules:
+      Hasktorio.CircuitNetwork
+  other-modules:
+      Paths_hasktorio
+  hs-source-dirs:
+      src
+  default-extensions:
+      LambdaCase
+      NoStarIsType
+      DerivingVia
+      DeriveAnyClass
+      GADTs
+      RoleAnnotations
+      DefaultSignatures
+      TypeFamilies
+      DataKinds
+      MagicHash
+  ghc-options: -fhide-source-paths -Wall
+  build-depends:
+      base
+  default-language: GHC2021
